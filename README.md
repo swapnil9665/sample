@@ -718,9 +718,9 @@ python src/learning_analysis.py
 
 ## Author
 
-**Shubham Patil**
+**Swapnil Tambe**
 
-GitHub: [Shubh823](https://github.com/Shubh823)
+GitHub: [swapnil9665](https://github.com/Swapnil9665)
 
 ---
 
