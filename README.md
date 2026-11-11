@@ -939,7 +939,7 @@ Final Product Mask
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Shubh823/RetailMind_AI.git
+git clone https://github.com/Swapnil9665/RetailMind.git
 
 cd RetailMind_AI
 ```
@@ -1038,9 +1038,9 @@ python src/learning_analysis.py
 
 ## Author
 
-**Shubham Patil**
+**Swapnil Tambe**
 
-GitHub: [Shubh823](https://github.com/Shubh823)
+GitHub: [Swapnil9665](https://github.com/Swapnil9665)
 
 ---
 
