@@ -3148,7 +3148,7 @@ This day introduced advanced retrieval techniques and the importance of evaluati
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Shubh823/RetailMind_AI.git
+git clone https://github.com/Swapnil9665/sample.git
 
 cd RetailMind_AI
 ```
@@ -3281,9 +3281,9 @@ python src/Day8_explainable_vision.py
 
 ## Author
 
-**Shubham Patil**
+**Swapnil Tambe**
 
-GitHub: [Shubh823](https://github.com/Shubh823)
+GitHub: [Swapnil9665](https://github.com/Swapnil9665)
 
 ---
 
